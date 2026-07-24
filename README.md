@@ -1,2 +1,2 @@
 Link
-https://1-my-tip-calc-q8xdwnsvcih4wqd2vrhnwq.streamlit.app/
+https://1-my-tip-calc-vhftl5yka62eqhj65veryu.streamlit.app/
